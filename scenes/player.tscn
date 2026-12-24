@@ -4,14 +4,13 @@
 [ext_resource type="Texture2D" uid="uid://bohy127tw8ga7" path="res://assets/icon.svg" id="2_qhqgy"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_dqkch"]
-size = Vector2(38, 38)
+size = Vector2(56, 56)
 
 [node name="Player" type="CharacterBody2D" unique_id=1878003346]
 motion_mode = 1
 script = ExtResource("1_g2els")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=580149930]
-position = Vector2(9, 9)
 shape = SubResource("RectangleShape2D_dqkch")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1446306258]
