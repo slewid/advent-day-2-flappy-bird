@@ -1,10 +1,14 @@
 [gd_scene format=3 uid="uid://caj0gvslw7awv"]
 
 [ext_resource type="Script" uid="uid://rnxvv11ok411" path="res://scripts/icicles.gd" id="1_nj241"]
-[ext_resource type="Texture2D" uid="uid://bohy127tw8ga7" path="res://assets/icon.svg" id="2_kdpey"]
+[ext_resource type="Texture2D" uid="uid://cavisy7oy4hyq" path="res://assets/icicle.png" id="2_nj241"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_dhhpc"]
-size = Vector2(62, 398)
+[sub_resource type="ConvexPolygonShape2D" id="ConvexPolygonShape2D_kdpey"]
+resource_name = "icicleShape"
+points = PackedVector2Array(32, -200, -4, 199, -32, -200)
+
+[sub_resource type="ConvexPolygonShape2D" id="ConvexPolygonShape2D_nj241"]
+points = PackedVector2Array(-4, -199, 31, 200, -31, 200)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_6pmox"]
 size = Vector2(10, 200)
@@ -16,22 +20,20 @@ script = ExtResource("1_nj241")
 position = Vector2(0, -310)
 
 [node name="Sprite2D" type="Sprite2D" parent="TopIcicle" unique_id=1759892836]
-scale = Vector2(0.5, 3.125)
-texture = ExtResource("2_kdpey")
+texture = ExtResource("2_nj241")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="TopIcicle" unique_id=474360667]
-shape = SubResource("RectangleShape2D_dhhpc")
+shape = SubResource("ConvexPolygonShape2D_kdpey")
 
 [node name="TopIcicle2" type="StaticBody2D" parent="." unique_id=1849558419]
 position = Vector2(0, 310)
 
 [node name="Sprite2D" type="Sprite2D" parent="TopIcicle2" unique_id=944453152]
-scale = Vector2(0.5, 3.125)
-texture = ExtResource("2_kdpey")
+texture = ExtResource("2_nj241")
 flip_v = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="TopIcicle2" unique_id=1701941437]
-shape = SubResource("RectangleShape2D_dhhpc")
+shape = SubResource("ConvexPolygonShape2D_nj241")
 
 [node name="ScoreZone" type="Area2D" parent="." unique_id=300017311]
 
